@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AceGrace Co. | Industrial Marketing Experts</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "tertiary-fixed-dim": "#bac8d7",
+                            "inverse-primary": "#ffb778",
+                            "inverse-on-surface": "#f0f1f2",
+                            "surface-tint": "#8e4e00",
+                            "outline": "#897362",
+                            "on-primary-fixed": "#2e1500",
+                            "secondary": "#55606a",
+                            "on-secondary-container": "#5b6670",
+                            "secondary-container": "#d9e4f0",
+                            "outline-variant": "#dcc2ae",
+                            "on-secondary-fixed": "#131d25",
+                            "tertiary": "#52606d",
+                            "on-background": "#191c1d",
+                            "on-surface": "#191c1d",
+                            "on-secondary": "#ffffff",
+                            "tertiary-fixed": "#d5e4f4",
+                            "on-error-container": "#93000a",
+                            "background": "#f8f9fa",
+                            "on-tertiary-container": "#34424e",
+                            "inverse-surface": "#2e3132",
+                            "on-tertiary-fixed": "#0f1d28",
+                            "on-tertiary": "#ffffff",
+                            "error-container": "#ffdad6",
+                            "on-primary-container": "#633500",
+                            "primary-fixed-dim": "#ffb778",
+                            "on-secondary-fixed-variant": "#3e4851",
+                            "surface-container-lowest": "#ffffff",
+                            "primary-container": "#ff9100",
+                            "on-primary": "#ffffff",
+                            "tertiary-container": "#a0aebd",
+                            "secondary-fixed": "#d9e4f0",
+                            "surface-container": "#edeeef",
+                            "on-surface-variant": "#564334",
+                            "primary": "#8e4e00",
+                            "on-tertiary-fixed-variant": "#3a4855",
+                            "surface-container-high": "#e7e8e9",
+                            "surface-container-low": "#f3f4f5",
+                            "surface-dim": "#d9dadb",
+                            "on-primary-fixed-variant": "#6c3a00",
+                            "secondary-fixed-dim": "#bdc8d3",
+                            "surface-container-highest": "#e1e3e4",
+                            "primary-fixed": "#ffdcc1",
+                            "on-error": "#ffffff",
+                            "surface-variant": "#e1e3e4",
+                            "error": "#ba1a1a",
+                            "surface": "#f8f9fa",
+                            "surface-bright": "#f8f9fa"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                    },
+                    "spacing": {
+                            "sm": "8px",
+                            "xxl": "80px",
+                            "gutter": "24px",
+                            "section": "120px",
+                            "margin-mobile": "20px",
+                            "xl": "40px",
+                            "lg": "24px",
+                            "margin-desktop": "64px",
+                            "xs": "4px",
+                            "md": "16px"
+                    },
+                    "fontFamily": {
+                            "headline-lg": ["Inter"],
+                            "headline-lg-mobile": ["Inter"],
+                            "label-md": ["Inter"],
+                            "headline-xl": ["Inter"],
+                            "headline-sm": ["Inter"],
+                            "body-md": ["Inter"],
+                            "body-lg": ["Inter"],
+                            "label-sm": ["Inter"],
+                            "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                            "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                            "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                            "headline-xl": ["60px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                            "body-md": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+                            "body-lg": ["18px", { "lineHeight": "32px", "fontWeight": "400" }],
+                            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #f8f9fa; /* bg-surface */
+            color: #191c1d; /* text-on-surface */
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .btn-primary {
+            background-color: #ff9100; /* Safety Orange */
+            color: #ffffff;
+            border-radius: 0.25rem; /* rounded-lg */
+            transition: background-color 0.2s ease-in-out;
+        }
+        .btn-primary:hover {
+            background-color: #e68200; /* Slightly darker orange */
+        }
+        .btn-secondary {
+            border: 1px solid #55606a; /* text-secondary */
+            color: #55606a;
+            border-radius: 0.25rem;
+            transition: all 0.2s ease-in-out;
+        }
+        .btn-secondary:hover {
+            background-color: #55606a;
+            color: #ffffff;
+        }
+        .section-padding {
+            padding-top: 120px; /* pt-section */
+            padding-bottom: 120px; /* pb-section */
+        }
+        .container-default {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding-left: 64px; /* px-margin-desktop */
+            padding-right: 64px;
+        }
+        @media (max-width: 768px) {
+            .section-padding {
+                padding-top: 80px; /* pt-xxl */
+                padding-bottom: 80px;
+            }
+            .container-default {
+                padding-left: 20px; /* px-margin-mobile */
+                padding-right: 20px;
+            }
+        }
+        .structural-border {
+            border: 1px solid #E5E7EB;
+        }
+    </style>
+</head>
+<body>
+<!-- TopNavBar -->
+<nav class="bg-surface w-full top-0 sticky border-b border-outline-variant z-50">
+<div class="flex justify-between items-center max-w-[1440px] mx-auto px-margin-desktop h-xxl md:px-margin-desktop px-margin-mobile">
+<!-- Brand -->
+<a class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight" href="#">
+                AceGrace Co.
+            </a>
+<!-- Desktop Navigation -->
+<ul class="hidden md:flex space-x-lg items-center">
+<li><a class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1" href="#">Home</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 ease-in-out" href="#">Services</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 ease-in-out" href="#">Industries</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 ease-in-out" href="#">About</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 ease-in-out" href="#">Contact</a></li>
+</ul>
+<!-- Trailing Action -->
+<div class="hidden md:block">
+<a class="btn-primary font-label-md text-label-md px-md py-sm inline-block" href="#">Get More Customers</a>
+</div>
+<!-- Mobile Menu Toggle (Icon placeholder) -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative bg-surface border-b border-outline-variant overflow-hidden">
+<div class="container-default flex flex-col md:flex-row items-center section-padding">
+<div class="w-full md:w-1/2 pr-0 md:pr-xl z-10">
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-md">
+                        Your Competitors Are Getting the Customers That Should Be Yours.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl max-w-xl">
+                        Stop watching lesser companies win your bids simply because they show up online. We build high-performance customer acquisition pipelines engineered specifically for industrial, manufacturing, and B2B service sectors. Precision-targeted, measurably effective, and built to dominate your local market.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-sm">
+<a class="btn-primary font-label-md text-label-md px-lg py-md text-center shadow-[0_4px_20px_rgba(0,0,0,0.05)]" href="#">
+                            Claim Your Market Share
+                        </a>
+<a class="btn-secondary font-label-md text-label-md px-lg py-md text-center bg-transparent" href="#">
+                            See How We Work
+                        </a>
+</div>
+</div>
+<div class="w-full md:w-1/2 mt-xl md:mt-0 relative">
+<div class="aspect-[4/3] rounded-lg structural-border overflow-hidden bg-surface-container-low shadow-[0_4px_20px_rgba(0,0,0,0.05)] relative">
+<!-- Image injected via placeholder -->
+<img alt="Architectural blueprint merging with concrete structure" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY-jkpn2ABqiDh-jNpSIuuzEgLEFqB2apJnkbBSGKN6Kp_ii1XPVnxUqVcYsnQWpHqy-xHXyPO06rTLk8IRJVlSSLmza4J5VKyUGF9KZ0a1Bm-VDfcrC1G75jxlobFwej5noEli0Vd0OVN7q19S5x30WpG1Y4pk6Itv5FUxA6g7En6QFvUjSC98uvUhijYIDvTrsY7qM35QDtNChagJAWwMSjJrtm4gPdenTp4Lg51Q8hRq1KnUL40cTmvkqzWEjr2gdnWnN5YbVwA"/>
+<!-- Subtle overlay for blueprint feel -->
+<div class="absolute inset-0 bg-blue-900/5 mix-blend-multiply"></div>
+</div>
+</div>
+</div>
+<!-- Abstract background graphic (blueprint lines) -->
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-5 pointer-events-none" style="background-image: repeating-linear-gradient(0deg, transparent, transparent 19px, #191c1d 20px), repeating-linear-gradient(90deg, transparent, transparent 19px, #191c1d 20px);"></div>
+</section>
+<!-- Problem Section: The Visibility Gap -->
+<section class="bg-surface-container-low section-padding border-b border-outline-variant">
+<div class="container-default">
+<div class="max-w-3xl mx-auto text-center mb-xl">
+<span class="inline-block bg-surface-container py-xs px-sm rounded-DEFAULT font-label-sm text-label-sm text-on-surface-variant mb-sm structural-border">THE VISIBILITY GAP</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">
+                        You're Great at What You Do. But Nobody Can Find You.
+                    </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        In the industrial sector, word-of-mouth is no longer enough to sustain aggressive growth. The reality is simple: if you aren't visible where procurement managers and facility directors are searching, you don't exist.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Card 1 -->
+<div class="bg-surface p-xl rounded-lg structural-border flex flex-col items-start hover:shadow-[0_4px_20px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<div class="w-12 h-12 bg-error-container rounded-DEFAULT flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-on-error-container" style="font-variation-settings: 'FILL' 1;">trending_down</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Losing to Inferior Competitors</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Companies with half your expertise are winning massive contracts simply because their digital footprint is stronger. They aren't better; they are just louder.
+                        </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface p-xl rounded-lg structural-border flex flex-col items-start hover:shadow-[0_4px_20px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<div class="w-12 h-12 bg-surface-container-highest rounded-DEFAULT flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-on-surface-variant" style="font-variation-settings: 'FILL' 1;">visibility_off</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Invisible to Procurement</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Modern B2B buyers conduct 70% of their research online before ever speaking to a sales rep. If your website looks like a digital brochure from 2005, you are immediately disqualified.
+                        </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface p-xl rounded-lg structural-border flex flex-col items-start hover:shadow-[0_4px_20px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<div class="w-12 h-12 bg-secondary-container rounded-DEFAULT flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Unpredictable Revenue</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Relying solely on existing relationships creates feast-or-famine cycles. You need a systemic, reliable pipeline of qualified leads that aren't dependent on networking events.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Solution Section: The Engineered Pipeline -->
+<section class="bg-surface section-padding">
+<div class="container-default">
+<div class="flex flex-col lg:flex-row items-center gap-xxl">
+<div class="w-full lg:w-1/2 order-2 lg:order-1">
+<div class="grid grid-cols-2 gap-sm">
+<div class="bg-surface-container-low p-lg rounded-lg structural-border">
+<span class="material-symbols-outlined text-primary mb-sm text-[32px]">architecture</span>
+<h4 class="font-label-md text-label-md text-on-surface mb-xs">Structural SEO</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Targeting high-intent industrial search terms.</p>
+</div>
+<div class="bg-surface-container-low p-lg rounded-lg structural-border mt-lg">
+<span class="material-symbols-outlined text-primary mb-sm text-[32px]">ads_click</span>
+<h4 class="font-label-md text-label-md text-on-surface mb-xs">Precision Ads</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Eliminating waste in ad spend.</p>
+</div>
+<div class="bg-surface-container-low p-lg rounded-lg structural-border">
+<span class="material-symbols-outlined text-primary mb-sm text-[32px]">query_stats</span>
+<h4 class="font-label-md text-label-md text-on-surface mb-xs">Data Analytics</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Measuring every interaction.</p>
+</div>
+<div class="bg-surface-container-low p-lg rounded-lg structural-border mt-lg">
+<span class="material-symbols-outlined text-primary mb-sm text-[32px]">factory</span>
+<h4 class="font-label-md text-label-md text-on-surface mb-xs">Industry Focus</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Speaking the language of your buyers.</p>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 order-1 lg:order-2">
+<span class="inline-block bg-surface-container py-xs px-sm rounded-DEFAULT font-label-sm text-label-sm text-on-surface-variant mb-sm structural-border">THE ENGINEERED SOLUTION</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">
+                            We Build the Customer Pipeline You Should Have Had From Day One.
+                        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl">
+                            At AceGrace Co., we don't do "fluffy" marketing. We architect digital acquisition systems designed to capture demand, outrank competitors, and convert anonymous traffic into high-value contracts. We treat marketing as an engineering discipline.
+                        </p>
+<ul class="space-y-md mb-xl">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-sm mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Dominate local and regional search results for your core services.</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-sm mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Deploy highly targeted ad campaigns that reach actual decision-makers.</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-sm mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Transform your website from a passive brochure into an active lead-generation asset.</span>
+</li>
+</ul>
+<a class="btn-primary font-label-md text-label-md px-lg py-md inline-flex items-center shadow-[0_4px_20px_rgba(0,0,0,0.05)]" href="#">
+                            Start Building Your Pipeline
+                            <span class="material-symbols-outlined ml-xs text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full mt-section border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-[1440px] mx-auto px-margin-desktop py-xl md:px-margin-desktop px-margin-mobile">
+<div class="mb-lg md:mb-0">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface block mb-xs">
+                    AceGrace Co.
+                </span>
+<span class="font-body-md text-body-md text-on-surface-variant">
+                    © 2024 AceGrace Co. Industrial Development. All rights reserved.
+                </span>
+</div>
+<ul class="flex flex-wrap justify-center md:justify-end gap-md">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Terms of Service</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Safety Standards</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Partner Portal</a></li>
+</ul>
+</div>
+</footer>
+</body></html>
